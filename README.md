@@ -2,7 +2,7 @@
 
 **Independent research portfolio | Reinforcement learning, game theory, and reproducible model evaluation**
 
-Maintainer: [Dmytro Zatsatynin](https://github.com/zatsarynin-dot), independent AI developer.
+Maintainer: [Dmytro Zatsatynin](https://github.com/zatsarynin), independent AI developer.
 
 We are investigating how AI learns sequential decisions under uncertainty, and how to verify that an apparent training improvement is real. Poker is an initial imperfect-information research environment. The planned product is an offline educational hand-history analyzer for adult learners and coaches, not real-time assistance or automated wagering.
 
