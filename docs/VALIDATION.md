@@ -6,7 +6,7 @@ A model update or lower training loss is not evidence of stronger play. Each exp
 
 1. Confirm legal actions, masks, observations and private-information boundaries.
 2. Trace the data from simulated environments through rollout/replay, Q-targets, losses, optimizers and updates.
-3. Save and reload a complete, verified state; maintain a single canonical active model and a rollback version separately from experimental candidates.
+3. Verify saved model, optimizer and moving-average state on reload. Preserve a canonical active model and a rollback version separately from experimental candidates. The current VRPO checkpoint does not retain the replay buffer or random-number-generator state; reload equivalence therefore does not imply bitwise equivalence to uninterrupted training.
 4. Check for numerical equivalence before admitting a same-math optimization. If arithmetic or learning dynamics change, treat the result as a separate experiment.
 5. Measure full-pipeline throughput, GPU energy, host/GPU memory and warm-up behavior, not an isolated microbenchmark or utilization percentage.
 6. Evaluate candidate policies on predefined mirrored deals against fixed baselines; report confidence intervals and non-inferiority results separately from claims of improvement.
